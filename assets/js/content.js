@@ -79,10 +79,10 @@ function renderHome(c) {
       .map((m, i) => {
         const link = m.link ? ` · <a href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.linkLabel || m.link)}</a>` : '';
         return `<article class="member">
-          ${imageHTML({ image: m.image, alt: m.alt }, i + 3, '', m.image ? '' : `Photo of ${m.name}`)}
+          ${m.image ? imageHTML({ image: m.image, alt: m.alt }, i + 3) : ''}
           <div class="member__role">${esc(m.role)}${link}</div>
           <h3>${esc(m.name)}</h3>
-          ${m.quote ? `<p class="member__quote">“${esc(m.quote)}”</p>` : ''}
+          ${m.text ? `<p class="member__text">${esc(m.text)}</p>` : ''}
         </article>`;
       })
       .join('');
@@ -99,6 +99,9 @@ function renderHome(c) {
 /* ---------- Commissions ---------- */
 function renderCommissions(c) {
   const cm = c.commissions;
+
+  const suitImages = $('[data-render="suit-images"]');
+  if (suitImages) suitImages.innerHTML = (cm.suit.images ?? []).map((img, i) => imageHTML(img, i)).join('');
 
   const included = $('[data-render="included"]');
   if (included) included.innerHTML = cm.suit.included.map((item) => `<li>${esc(item)}</li>`).join('');

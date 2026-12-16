@@ -5,23 +5,28 @@
   },
   "status": {
     "heading": "Commission status",
-    "tosText": "By commissioning us you agree to our",
+    "tosText": "Before commissioning, you are required to read and agree to the",
     "tosLinkText": "Terms of Service"
   },
   "suit": {
     "heading": "Suit info",
-    "referenceTitle": "Your character, your suit",
-    "referenceText": "Please send a complete reference sheet with multiple views of your character. Changes after we start can't be applied, so make sure the ref is final.",
-    "includedTitle": "What's included",
+    "images": [
+      { "image": "/uploads/suit-closeup-glasses-1.jpg", "alt": "Close-up of a grey fursuit head wearing round glasses" },
+      { "image": "/uploads/suit-closeup-glasses-2.jpg", "alt": "Close-up of a grey fursuit muzzle with round glasses" }
+    ],
+    "referenceTitle": "Your character, your suit!",
+    "referenceText": "Your fursuit is built around your own lovely fursona, so the clearer your vision, the better the result. Please provide a clear multi-view reference sheet that includes all the details exactly as you want them in the final suit. This reference will be followed strictly during the build process. Changes made after submitting your reference sheet will not be added to the suit. For example, if markings, colors, or design elements are changed later, those updates will not be incorporated. Be sure your reference is complete and final before submitting.",
+    "includedTitle": "What is included in your suit?",
+    "includedIntro": "Every suit is crafted with care, comfort, and durability in mind. Your build includes:",
     "included": [
-      "Muzzle fan (runs on a power bank, 3 AA batteries or USB-C)",
-      "Full lining",
-      "Removable head padding",
-      "3D-printed head base",
-      "Neck pocket"
+      "A built-in fan in the muzzle for ventilation (power bank included; requires 3 AA batteries, USB-C)",
+      "Fully lined",
+      "Removable head padding for adjustable comfort",
+      "A sturdy 3D-printed head base",
+      "A discreet pocket in the neck for small essentials"
     ],
     "materialsTitle": "Materials",
-    "materialsText": "Faux fur from Stoffhummel and Big Z Fabric."
+    "materialsText": "We use high-quality faux fur from Stoffhummel, in partnership with Big Z Fabric, to ensure a soft, durable, and vibrant finish."
   },
   "prices": {
     "heading": "Payment & prices",
@@ -30,26 +35,27 @@
       { "name": "Handpaws", "price": "€115+" },
       { "name": "Feetpaws", "price": "€250+" },
       { "name": "Tails", "price": "By size" },
-      { "name": "Mini partial", "price": "€600+" },
-      { "name": "Full partial", "price": "€800+" }
+      { "name": "Mini Partial", "price": "€600+" },
+      { "name": "Full Partial", "price": "€800+" }
     ],
-    "note": "Prices in EUR, excluding shipping.",
-    "paymentTitle": "Payment",
+    "note": "All prices are listed in euros (€) and include all fees except shipping.",
+    "paymentTitle": "Payment and process",
     "payment": [
-      "50% deposit to secure your slot",
-      "Remaining 50% before shipping",
-      "PayPal or Tikkie"
+      "A 50% deposit is required to secure your commission slot, the remaining balance is due before shipping",
+      "Payments are accepted via PayPal and Tikkie",
+      "All quotes are estimates and do not include shipping, which will be calculated at the end"
     ]
   },
   "timeline": {
     "heading": "Creation timeline",
     "steps": [
-      { "title": "In the queue", "text": "Your slot is secured and you're waiting for your turn." },
-      { "title": "Production", "text": "Your suit is being made, roughly 2–3 months." },
-      { "title": "Finishing & shipping", "text": "Final checks, a photoshoot and then it's on its way." }
+      { "title": "In the queue", "text": "Once your slot is secured, you’ll be placed in the queue. The wait time depends on the number of active commissions ahead of you." },
+      { "title": "Production", "text": "When your suit enters production, the magic begins. This stage typically takes around 2–3 months from start to finish." },
+      { "title": "Finishing & shipping", "text": "Final touches, quality checks, and preparation for shipping." }
     ],
-    "note": "All timelines are estimates.",
-    "trelloButton": "Follow progress on Trello"
+    "note": "Please note: timelines are estimates. Delays can happen due to unforeseen circumstances, such as material shipping times, but you’ll always be kept in the loop.",
+    "trelloText": "Want to follow the progress? Check the Trello queue:",
+    "trelloButton": "Trello queue"
   },
   "form": {
     "heading": "Commission form",

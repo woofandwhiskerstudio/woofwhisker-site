@@ -7,21 +7,21 @@
     {
       "year": "2026",
       "items": [
-        { "image": "", "alt": "", "link": "" },
-        { "image": "", "alt": "", "link": "" },
-        { "image": "", "alt": "", "link": "" },
-        { "image": "", "alt": "", "link": "" },
-        { "image": "", "alt": "", "link": "" },
-        { "image": "", "alt": "", "link": "" }
+        { "image": "/uploads/2026-blue-partial.jpg", "alt": "Blue and white partial fursuit", "link": "https://www.instagram.com/p/DVgb-C8DL4u/" },
+        { "image": "/uploads/2026-grey-head-glasses.jpg", "alt": "Grey fursuit head with round glasses", "link": "https://www.instagram.com/p/DYAKZWljNLa/" },
+        { "image": "/uploads/2026-red-black-handpaws.jpg", "alt": "Black handpaws with red claws", "link": "" },
+        { "image": "/uploads/2026-light-blue-handpaws.jpg", "alt": "Light blue handpaws with pink pads", "link": "" },
+        { "image": "/uploads/2026-black-white-handpaws.jpg", "alt": "Black and white handpaws with white claws", "link": "" },
+        { "image": "/uploads/2026-purple-head.jpg", "alt": "Purple and white fursuit head", "link": "" }
       ]
     },
     {
       "year": "2025",
       "items": [
-        { "image": "", "alt": "", "link": "" },
-        { "image": "", "alt": "", "link": "" },
-        { "image": "", "alt": "", "link": "" },
-        { "image": "", "alt": "", "link": "" }
+        { "image": "/uploads/2025-leopard-partial.jpg", "alt": "Leopard-spotted fursuit with tail", "link": "" },
+        { "image": "/uploads/2025-brown-head-handpaws.jpg", "alt": "Dark brown fursuit head with handpaws", "link": "" },
+        { "image": "/uploads/2025-navy-head.jpg", "alt": "Navy blue fursuit head with glasses", "link": "" },
+        { "image": "/uploads/2025-black-white-handpaws.jpg", "alt": "Black and white handpaws with a cross marking", "link": "" }
       ]
     }
   ]

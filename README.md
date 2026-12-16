@@ -49,7 +49,7 @@ the header pill, the status banner, the sidebar label and whether the commission
 - [ ] Turn on email notifications for the `commission` form in Netlify
 - [ ] Confirm the commission form fields with the owner
 - [ ] Add the real photos (`uploads/`) and fill in alt texts
-- [ ] Add a share image at `uploads/og-image.jpg` (1200×630) for link previews
-- [ ] Fill in the Instagram, Telegram, email, ToS and Trello links in `content/settings.json`
+- [x] Share image at `uploads/og-image.jpg`
+- [x] Real Instagram, Telegram, email, ToS and Trello links
 - [ ] Add the maker's name and line on the team card
 - [ ] Point the woofwhisker.nl DNS to Netlify and check HTTPS

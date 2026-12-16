@@ -12,10 +12,10 @@
     "closedFormText": "Keep an eye on Instagram or Telegram, we'll announce it when slots open up again."
   },
   "links": {
-    "instagram": "#",
-    "telegram": "#",
-    "email": "#",
-    "tos": "#",
-    "trello": "#"
+    "instagram": "https://www.instagram.com/woof_whiskerstudio/",
+    "telegram": "https://t.me/Drxplet",
+    "email": "mailto:studiowoofandwhisker@gmail.com",
+    "tos": "https://docs.google.com/document/d/1rvRpjmtJ4QrJvxVgLqi1DuW9vs1Z2n6sbbkZMUeB-Qw/edit?usp=sharing",
+    "trello": "https://trello.com/b/fsqLfQ1R/woof-and-whisker-process"
   }
 }
