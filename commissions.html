@@ -78,12 +78,14 @@
         <!-- 2. Suit info -->
         <section class="csec" id="suit">
           <h2 data-c="commissions.suit.heading"></h2>
+          <div class="suit-images" data-render="suit-images"></div>
           <div class="sub">
             <h3 data-c="commissions.suit.referenceTitle"></h3>
             <p data-c="commissions.suit.referenceText"></p>
           </div>
           <div class="sub">
             <h3 data-c="commissions.suit.includedTitle"></h3>
+            <p data-c="commissions.suit.includedIntro"></p>
             <ul class="clean-list" data-render="included"></ul>
           </div>
           <div class="sub">
@@ -108,7 +110,8 @@
           <h2 data-c="commissions.timeline.heading"></h2>
           <ol class="steps" data-render="steps"></ol>
           <p class="note" data-c="commissions.timeline.note"></p>
-          <div class="btn-row" style="margin-top: var(--s4)">
+          <p class="trello-text" data-c="commissions.timeline.trelloText"></p>
+          <div class="btn-row" style="margin-top: var(--s3)">
             <a class="btn btn--ghost" href="#" data-href="settings.links.trello" target="_blank" rel="noopener" data-c="commissions.timeline.trelloButton"></a>
           </div>
         </section>

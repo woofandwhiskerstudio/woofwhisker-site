@@ -91,6 +91,12 @@ collections:
                 fields:
                   - { name: value, label: "Big text", widget: string }
                   - { name: label, label: "Small text", widget: string }
+              - name: image
+                label: Photo
+                widget: object
+                fields:
+                  - { name: image, label: Photo, widget: image, required: false }
+                  - { name: alt, label: "Description (for screen readers)", widget: string, required: false }
           - name: team
             label: Team
             widget: object
@@ -103,7 +109,7 @@ collections:
                 fields:
                   - { name: name, label: Name, widget: string }
                   - { name: role, label: Role, widget: string }
-                  - { name: quote, label: "Short line", widget: string, required: false }
+                  - { name: text, label: "Short text", widget: text, required: false }
                   - { name: image, label: Photo, widget: image, required: false }
                   - { name: alt, label: "Photo description", widget: string, required: false }
                   - { name: link, label: "Link (optional)", widget: string, required: false }
@@ -149,9 +155,18 @@ collections:
             widget: object
             fields:
               - { name: heading, label: Heading, widget: string }
+              - name: images
+                label: Photos (2)
+                widget: list
+                min: 2
+                max: 2
+                fields:
+                  - { name: image, label: Photo, widget: image }
+                  - { name: alt, label: "Description (for screen readers)", widget: string, required: false }
               - { name: referenceTitle, label: "Reference: title", widget: string }
               - { name: referenceText, label: "Reference: text", widget: text }
               - { name: includedTitle, label: "Included: title", widget: string }
+              - { name: includedIntro, label: "Included: intro line", widget: string }
               - { name: included, label: "Included items", widget: list, field: { name: item, label: Item, widget: string } }
               - { name: materialsTitle, label: "Materials: title", widget: string }
               - { name: materialsText, label: "Materials: text", widget: text }
@@ -181,6 +196,7 @@ collections:
                   - { name: title, label: Title, widget: string }
                   - { name: text, label: Text, widget: string }
               - { name: note, label: "Note under steps", widget: string }
+              - { name: trelloText, label: "Text above Trello button", widget: string }
               - { name: trelloButton, label: "Trello button text", widget: string }
           - name: form
             label: "5. Commission form"

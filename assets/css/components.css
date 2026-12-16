@@ -13,9 +13,12 @@
 .fact b { display: block; font-family: var(--serif); font-weight: 400; font-size: 1.6rem; }
 
 .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s4); margin-top: var(--s6); }
-.member .img { aspect-ratio: 1 / 1; margin-bottom: var(--s3); }
+.member { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--s5) var(--s4); }
+.member .img { aspect-ratio: 1 / 1; margin-bottom: var(--s4); }
+.member h3 { margin-top: .2rem; }
 .member__role { font-size: .85rem; font-weight: 700; color: var(--accent); }
-.member__quote { margin-top: var(--s2); color: var(--muted); font-style: italic; }
+.member__text { margin-top: var(--s3); color: var(--muted); }
+.about__image { aspect-ratio: 16 / 9; margin-top: var(--s5); }
 
 .head-row { display: flex; justify-content: space-between; align-items: end; gap: var(--s4); flex-wrap: wrap; }
 .teaser { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s3); margin-top: var(--s5); }
@@ -82,6 +85,10 @@
 .tos { margin-top: var(--s4); color: var(--muted); }
 .tos a { color: var(--ink); font-weight: 700; }
 
+.suit-images { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); margin-bottom: var(--s5); }
+.suit-images .img { aspect-ratio: 4 / 3; }
+.sub p + .clean-list { margin-top: var(--s2); }
+.trello-text { margin-top: var(--s5); font-weight: 600; }
 .sub { margin-top: var(--s5); }
 .sub:first-of-type { margin-top: 0; }
 .sub h3 { margin-bottom: var(--s2); }
@@ -214,6 +221,7 @@
   .hero__grid, .about { grid-template-columns: 1fr; gap: var(--s6); }
   .team { grid-template-columns: 1fr; gap: var(--s5); }
   .member .img { aspect-ratio: 4 / 3; }
+  .suit-images { gap: var(--s2); }
   .teaser { grid-template-columns: repeat(2, 1fr); }
 
   .comm { grid-template-columns: 1fr; gap: 0; }
