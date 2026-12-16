@@ -1,0 +1,68 @@
+{
+  "page": {
+    "eyebrow": "Commissions",
+    "title": "Custom suits, made for you."
+  },
+  "status": {
+    "heading": "Commission status",
+    "tosText": "Before commissioning, you are required to read and agree to the",
+    "tosLinkText": "Terms of Service"
+  },
+  "suit": {
+    "heading": "Suit info",
+    "images": [
+      { "image": "/uploads/suit-closeup-glasses-1.jpg", "alt": "Close-up of a grey fursuit head wearing round glasses" },
+      { "image": "/uploads/suit-closeup-glasses-2.jpg", "alt": "Close-up of a grey fursuit muzzle with round glasses" }
+    ],
+    "referenceTitle": "Your character, your suit!",
+    "referenceText": "Your fursuit is built around your own lovely fursona, so the clearer your vision, the better the result. Please provide a clear multi-view reference sheet that includes all the details exactly as you want them in the final suit. This reference will be followed strictly during the build process. Changes made after submitting your reference sheet will not be added to the suit. For example, if markings, colors, or design elements are changed later, those updates will not be incorporated. Be sure your reference is complete and final before submitting.",
+    "includedTitle": "What is included in your suit?",
+    "includedIntro": "Every suit is crafted with care, comfort, and durability in mind. Your build includes:",
+    "included": [
+      "A built-in fan in the muzzle for ventilation (power bank included; requires 3 AA batteries, USB-C)",
+      "Fully lined",
+      "Removable head padding for adjustable comfort",
+      "A sturdy 3D-printed head base",
+      "A discreet pocket in the neck for small essentials"
+    ],
+    "materialsTitle": "Materials",
+    "materialsText": "We use high-quality faux fur from Stoffhummel, in partnership with Big Z Fabric, to ensure a soft, durable, and vibrant finish."
+  },
+  "prices": {
+    "heading": "Payment & prices",
+    "items": [
+      { "name": "Heads", "price": "€550+" },
+      { "name": "Handpaws", "price": "€115+" },
+      { "name": "Feetpaws", "price": "€250+" },
+      { "name": "Tails", "price": "By size" },
+      { "name": "Mini Partial", "price": "€600+" },
+      { "name": "Full Partial", "price": "€800+" }
+    ],
+    "note": "All prices are listed in euros (€) and include all fees except shipping.",
+    "paymentTitle": "Payment and process",
+    "payment": [
+      "A 50% deposit is required to secure your commission slot, the remaining balance is due before shipping",
+      "Payments are accepted via PayPal and Tikkie",
+      "All quotes are estimates and do not include shipping, which will be calculated at the end"
+    ]
+  },
+  "timeline": {
+    "heading": "Creation timeline",
+    "steps": [
+      { "title": "In the queue", "text": "Once your slot is secured, you’ll be placed in the queue. The wait time depends on the number of active commissions ahead of you." },
+      { "title": "Production", "text": "When your suit enters production, the magic begins. This stage typically takes around 2–3 months from start to finish." },
+      { "title": "Finishing & shipping", "text": "Final touches, quality checks, and preparation for shipping." }
+    ],
+    "note": "Please note: timelines are estimates. Delays can happen due to unforeseen circumstances, such as material shipping times, but you’ll always be kept in the loop.",
+    "trelloText": "Want to follow the progress? Check the Trello queue:",
+    "trelloButton": "Trello queue"
+  },
+  "form": {
+    "heading": "Commission form",
+    "closedHeading": "Closed for now",
+    "intro": "Read everything above? Then tell us about your character.",
+    "submitButton": "Send request",
+    "thanksTitle": "Thanks, we got your request!",
+    "thanksText": "We'll get back to you as soon as possible through the contact details you gave us."
+  }
+}
