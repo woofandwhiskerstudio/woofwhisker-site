@@ -1,0 +1,28 @@
+{
+  "page": {
+    "eyebrow": "Gallery",
+    "title": "Finished suits."
+  },
+  "years": [
+    {
+      "year": "2026",
+      "items": [
+        { "image": "", "alt": "", "link": "" },
+        { "image": "", "alt": "", "link": "" },
+        { "image": "", "alt": "", "link": "" },
+        { "image": "", "alt": "", "link": "" },
+        { "image": "", "alt": "", "link": "" },
+        { "image": "", "alt": "", "link": "" }
+      ]
+    },
+    {
+      "year": "2025",
+      "items": [
+        { "image": "", "alt": "", "link": "" },
+        { "image": "", "alt": "", "link": "" },
+        { "image": "", "alt": "", "link": "" },
+        { "image": "", "alt": "", "link": "" }
+      ]
+    }
+  ]
+}

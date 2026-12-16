@@ -1,0 +1,21 @@
+{
+  "siteName": "Woof & Whisker",
+  "commissionsOpen": true,
+  "status": {
+    "openShort": "Commissions open",
+    "closedShort": "Commissions closed",
+    "openTitle": "Custom commissions are currently open!",
+    "openText": "Read everything first, the commission form is at the bottom of this page.",
+    "closedTitle": "Custom commissions are currently closed.",
+    "closedText": "You can still read all the info below.",
+    "closedFormTitle": "Commissions are closed right now.",
+    "closedFormText": "Keep an eye on Instagram or Telegram, we'll announce it when slots open up again."
+  },
+  "links": {
+    "instagram": "#",
+    "telegram": "#",
+    "email": "#",
+    "tos": "#",
+    "trello": "#"
+  }
+}

@@ -1,0 +1,221 @@
+# Control panel configuration (Decap CMS)
+# TODO before going live:
+#   - set `repo` to the final GitHub repo (after the transfer to the owner)
+#   - set up GitHub OAuth on Netlify (Site configuration > Access & security > OAuth)
+
+backend:
+  name: github
+  repo: OWNER/woofwhisker-site
+  branch: main
+
+# Lets you test the panel locally with `npx decap-server` (no login needed)
+local_backend: true
+
+media_folder: uploads
+public_folder: /uploads
+
+site_url: https://woofwhisker.nl
+display_url: https://woofwhisker.nl
+locale: en
+
+collections:
+  - name: site
+    label: Website
+    editor:
+      preview: false
+    files:
+      # ------------------------------------------------------------
+      - name: settings
+        label: Settings & commission status
+        file: content/settings.json
+        format: json
+        fields:
+          - { name: commissionsOpen, label: "Commissions open", widget: boolean, hint: "Turn off to show 'closed' everywhere and hide the commission form" }
+          - { name: siteName, label: "Site name (header)", widget: string }
+          - name: status
+            label: Status texts
+            widget: object
+            collapsed: true
+            fields:
+              - { name: openShort, label: "Header pill when open", widget: string }
+              - { name: closedShort, label: "Header pill when closed", widget: string }
+              - { name: openTitle, label: "Banner title when open", widget: string }
+              - { name: openText, label: "Banner text when open", widget: string }
+              - { name: closedTitle, label: "Banner title when closed", widget: string }
+              - { name: closedText, label: "Banner text when closed", widget: string }
+              - { name: closedFormTitle, label: "Message instead of form: title", widget: string }
+              - { name: closedFormText, label: "Message instead of form: text", widget: text }
+          - name: links
+            label: Links
+            widget: object
+            fields:
+              - { name: instagram, label: Instagram, widget: string }
+              - { name: telegram, label: Telegram, widget: string }
+              - { name: email, label: "Email (mailto:you@example.com)", widget: string }
+              - { name: tos, label: "Terms of Service", widget: string }
+              - { name: trello, label: Trello board, widget: string }
+
+      # ------------------------------------------------------------
+      - name: home
+        label: Home page
+        file: content/home.json
+        format: json
+        fields:
+          - name: hero
+            label: Top of the page
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Small text above title", widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: lead, label: Intro text, widget: text }
+              - { name: primaryButton, label: "Button 1 (commissions)", widget: string }
+              - { name: secondaryButton, label: "Button 2 (gallery)", widget: string }
+              - name: images
+                label: Photos (2)
+                widget: list
+                min: 2
+                max: 2
+                fields:
+                  - { name: image, label: Photo, widget: image, required: false }
+                  - { name: alt, label: "Description (for screen readers)", widget: string, required: false }
+          - name: about
+            label: Meet the studio
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Small text above title", widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: paragraphs, label: Paragraphs, widget: list, field: { name: paragraph, label: Paragraph, widget: text } }
+              - name: facts
+                label: Facts
+                widget: list
+                fields:
+                  - { name: value, label: "Big text", widget: string }
+                  - { name: label, label: "Small text", widget: string }
+          - name: team
+            label: Team
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Small text above title", widget: string }
+              - { name: title, label: Title, widget: string }
+              - name: members
+                label: Members
+                widget: list
+                fields:
+                  - { name: name, label: Name, widget: string }
+                  - { name: role, label: Role, widget: string }
+                  - { name: quote, label: "Short line", widget: string, required: false }
+                  - { name: image, label: Photo, widget: image, required: false }
+                  - { name: alt, label: "Photo description", widget: string, required: false }
+                  - { name: link, label: "Link (optional)", widget: string, required: false }
+                  - { name: linkLabel, label: "Link text", widget: string, required: false }
+          - name: galleryTeaser
+            label: Gallery preview
+            widget: object
+            hint: Shows the first 4 photos of the newest gallery year
+            fields:
+              - { name: eyebrow, label: "Small text above title", widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: button, label: Button text, widget: string }
+          - name: cta
+            label: Bottom call to action
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Small text above title", widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: string }
+
+      # ------------------------------------------------------------
+      - name: commissions
+        label: Commissions page
+        file: content/commissions.json
+        format: json
+        fields:
+          - name: page
+            label: Page title
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Small text above title", widget: string }
+              - { name: title, label: Title, widget: string }
+          - name: status
+            label: "1. Commission status"
+            widget: object
+            hint: The open/closed switch itself is under 'Settings & commission status'
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - { name: tosText, label: "ToS sentence", widget: string }
+              - { name: tosLinkText, label: "ToS link text", widget: string }
+          - name: suit
+            label: "2. Suit info"
+            widget: object
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - { name: referenceTitle, label: "Reference: title", widget: string }
+              - { name: referenceText, label: "Reference: text", widget: text }
+              - { name: includedTitle, label: "Included: title", widget: string }
+              - { name: included, label: "Included items", widget: list, field: { name: item, label: Item, widget: string } }
+              - { name: materialsTitle, label: "Materials: title", widget: string }
+              - { name: materialsText, label: "Materials: text", widget: text }
+          - name: prices
+            label: "3. Payment & prices"
+            widget: object
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - name: items
+                label: Prices
+                widget: list
+                fields:
+                  - { name: name, label: Item, widget: string }
+                  - { name: price, label: Price, widget: string }
+              - { name: note, label: "Note under prices", widget: string }
+              - { name: paymentTitle, label: "Payment: title", widget: string }
+              - { name: payment, label: "Payment rules", widget: list, field: { name: item, label: Rule, widget: string } }
+          - name: timeline
+            label: "4. Creation timeline"
+            widget: object
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - name: steps
+                label: Steps
+                widget: list
+                fields:
+                  - { name: title, label: Title, widget: string }
+                  - { name: text, label: Text, widget: string }
+              - { name: note, label: "Note under steps", widget: string }
+              - { name: trelloButton, label: "Trello button text", widget: string }
+          - name: form
+            label: "5. Commission form"
+            widget: object
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - { name: closedHeading, label: "Heading when closed", widget: string }
+              - { name: intro, label: Intro text, widget: string }
+              - { name: submitButton, label: Send button text, widget: string }
+              - { name: thanksTitle, label: "Thank-you page: title", widget: string }
+              - { name: thanksText, label: "Thank-you page: text", widget: text }
+
+      # ------------------------------------------------------------
+      - name: gallery
+        label: Gallery
+        file: content/gallery.json
+        format: json
+        fields:
+          - name: page
+            label: Page title
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Small text above title", widget: string }
+              - { name: title, label: Title, widget: string }
+          - name: years
+            label: Years
+            widget: list
+            summary: "{{fields.year}}"
+            fields:
+              - { name: year, label: Year, widget: string }
+              - name: items
+                label: Photos
+                widget: list
+                summary: "{{fields.alt}}"
+                fields:
+                  - { name: image, label: Photo, widget: image }
+                  - { name: alt, label: "Description (which suit)", widget: string, required: false }
+                  - { name: link, label: "Instagram post (optional)", widget: string, required: false }

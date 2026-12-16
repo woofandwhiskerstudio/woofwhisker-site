@@ -1,0 +1,62 @@
+{
+  "page": {
+    "eyebrow": "Commissions",
+    "title": "Custom suits, made for you."
+  },
+  "status": {
+    "heading": "Commission status",
+    "tosText": "By commissioning us you agree to our",
+    "tosLinkText": "Terms of Service"
+  },
+  "suit": {
+    "heading": "Suit info",
+    "referenceTitle": "Your character, your suit",
+    "referenceText": "Please send a complete reference sheet with multiple views of your character. Changes after we start can't be applied, so make sure the ref is final.",
+    "includedTitle": "What's included",
+    "included": [
+      "Muzzle fan (runs on a power bank, 3 AA batteries or USB-C)",
+      "Full lining",
+      "Removable head padding",
+      "3D-printed head base",
+      "Neck pocket"
+    ],
+    "materialsTitle": "Materials",
+    "materialsText": "Faux fur from Stoffhummel and Big Z Fabric."
+  },
+  "prices": {
+    "heading": "Payment & prices",
+    "items": [
+      { "name": "Heads", "price": "€550+" },
+      { "name": "Handpaws", "price": "€115+" },
+      { "name": "Feetpaws", "price": "€250+" },
+      { "name": "Tails", "price": "By size" },
+      { "name": "Mini partial", "price": "€600+" },
+      { "name": "Full partial", "price": "€800+" }
+    ],
+    "note": "Prices in EUR, excluding shipping.",
+    "paymentTitle": "Payment",
+    "payment": [
+      "50% deposit to secure your slot",
+      "Remaining 50% before shipping",
+      "PayPal or Tikkie"
+    ]
+  },
+  "timeline": {
+    "heading": "Creation timeline",
+    "steps": [
+      { "title": "In the queue", "text": "Your slot is secured and you're waiting for your turn." },
+      { "title": "Production", "text": "Your suit is being made, roughly 2–3 months." },
+      { "title": "Finishing & shipping", "text": "Final checks, a photoshoot and then it's on its way." }
+    ],
+    "note": "All timelines are estimates.",
+    "trelloButton": "Follow progress on Trello"
+  },
+  "form": {
+    "heading": "Commission form",
+    "closedHeading": "Closed for now",
+    "intro": "Read everything above? Then tell us about your character.",
+    "submitButton": "Send request",
+    "thanksTitle": "Thanks, we got your request!",
+    "thanksText": "We'll get back to you as soon as possible through the contact details you gave us."
+  }
+}

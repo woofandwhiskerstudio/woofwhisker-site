@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "eyebrow": "Kemono fursuit studio · Netherlands",
+    "title": "Soft shapes, big expressions.",
+    "lead": "Handmade kemono-style fursuits, built around cute faces and all-day comfort.",
+    "primaryButton": "View commissions",
+    "secondaryButton": "See the gallery",
+    "images": [
+      { "image": "", "alt": "Fursuit made by Woof and Whisker Studio" },
+      { "image": "", "alt": "Fursuit made by Woof and Whisker Studio" }
+    ]
+  },
+  "about": {
+    "eyebrow": "Meet the studio",
+    "title": "A small studio with a lot of care.",
+    "paragraphs": [
+      "Woof and Whisker Studio is a small, independent maker of custom kemono-style fursuits. We focus on cute expressions, soft shapes and suits you can actually wear all day.",
+      "Every suit passes through three pairs of hands before it ships: the maker, a tester and a photographer."
+    ],
+    "facts": [
+      { "value": "Nov 2024", "label": "Studio founded" },
+      { "value": "3× checked", "label": "Before every delivery" }
+    ]
+  },
+  "team": {
+    "eyebrow": "The team",
+    "title": "Who touches your suit.",
+    "members": [
+      {
+        "name": "The maker",
+        "role": "Founder & maker",
+        "link": "",
+        "linkLabel": "",
+        "quote": "Short personal line goes here.",
+        "image": "",
+        "alt": "The maker of Woof and Whisker Studio"
+      },
+      {
+        "name": "Ace Furfox",
+        "role": "Partner & suit tester",
+        "link": "",
+        "linkLabel": "",
+        "quote": "Wears every suit before you do.",
+        "image": "",
+        "alt": "Ace Furfox"
+      },
+      {
+        "name": "George the protogen",
+        "role": "Photographer",
+        "link": "https://georgeshoots.nl",
+        "linkLabel": "georgeshoots.nl",
+        "quote": "Every suit gets a proper photoshoot before delivery.",
+        "image": "",
+        "alt": "George the protogen"
+      }
+    ]
+  },
+  "galleryTeaser": {
+    "eyebrow": "Recent work",
+    "title": "From the gallery.",
+    "button": "Full gallery"
+  },
+  "cta": {
+    "eyebrow": "Your character, your suit",
+    "title": "Want a suit of your own?",
+    "text": "Send us a message for a free quote."
+  }
+}
