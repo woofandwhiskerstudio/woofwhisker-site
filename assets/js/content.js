@@ -117,28 +117,76 @@ function renderCommissions(c) {
 }
 
 /* ---------- Gallery ---------- */
+const countLabel = (n) => `${n} ${n === 1 ? 'photo' : 'photos'}`;
+
 function renderGallery(c) {
   const target = $('[data-render="gallery"]');
   if (!target) return;
 
   const years = [...c.gallery.years].sort((a, b) => String(b.year).localeCompare(String(a.year)));
-  target.innerHTML = years
+  const ORDER = ['Heads', 'Paws', 'Tails', 'Feetpaws', 'Partials', 'Fullsuits'];
+  const categories = [...new Set(years.flatMap((y) => y.items.flatMap((item) => item.categories ?? [])))]
+    .sort((x, y) => (ORDER.indexOf(x) + 1 || 99) - (ORDER.indexOf(y) + 1 || 99));
+
+  const filter = categories.length > 1
+    ? `<div class="filter" role="group" aria-label="Filter photos">
+        <button type="button" class="filter__btn is-active" data-filter="all" aria-pressed="true">All</button>
+        ${categories.map((cat) => `<button type="button" class="filter__btn" data-filter="${esc(cat)}" aria-pressed="false">${esc(cat)}</button>`).join('')}
+      </div>`
+    : '';
+
+  target.innerHTML = filter + years
     .map((y, yi) => {
-      const count = y.items.length;
       const tiles = y.items
         .map((item, i) => {
           const label = item.alt || `Suit ${i + 1} from ${y.year}`;
           return `<button type="button" class="tile" aria-label="Open ${esc(label)}"
-                    data-image="${esc(item.image)}" data-alt="${esc(item.alt)}" data-link="${esc(item.link)}" data-tone="${i + yi}">
+                    data-image="${esc(item.image)}" data-alt="${esc(item.alt)}" data-link="${esc(item.link)}"
+                    data-tone="${i + yi}" data-cats="${esc((item.categories ?? []).join('|'))}">
                     ${imageHTML(item, i + yi)}
                   </button>`;
         })
         .join('');
       return `<section class="year">
-        <h2>${esc(y.year)} <small>${count} ${count === 1 ? 'suit' : 'suits'}</small></h2>
+        <h2>${esc(y.year)} <small data-count>${countLabel(y.items.length)}</small></h2>
         <div class="gallery-grid">${tiles}</div>
       </section>`;
     })
+    .join('');
+
+  target.querySelectorAll('.filter__btn').forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const value = btn.dataset.filter;
+      target.querySelectorAll('.filter__btn').forEach((b) => {
+        b.classList.toggle('is-active', b === btn);
+        b.setAttribute('aria-pressed', String(b === btn));
+      });
+      target.querySelectorAll('.year').forEach((section) => {
+        let visible = 0;
+        section.querySelectorAll('.tile').forEach((tile) => {
+          const show = value === 'all' || tile.dataset.cats.split('|').includes(value);
+          tile.hidden = !show;
+          if (show) visible++;
+        });
+        section.hidden = visible === 0;
+        section.querySelector('[data-count]').textContent = countLabel(visible);
+      });
+    })
+  );
+}
+
+/* ---------- FAQ ---------- */
+function renderFaq(c) {
+  const target = $('[data-render="faq"]');
+  if (!target) return;
+  const items = c.commissions.faq?.items ?? [];
+  if (!items.length) {
+    $('#faq')?.remove();
+    $('.sidebar a[href="#faq"]')?.parentElement.remove();
+    return;
+  }
+  target.innerHTML = items
+    .map((q) => `<details class="faq__item"><summary>${esc(q.question)}</summary><p>${esc(q.answer)}</p></details>`)
     .join('');
 }
 
@@ -156,6 +204,7 @@ export async function loadContent() {
   renderHome(c);
   renderCommissions(c);
   renderGallery(c);
+  renderFaq(c);
   fillBindings(c);
   applyStatus(c);
 
