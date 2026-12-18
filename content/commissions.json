@@ -11,8 +11,14 @@
   "suit": {
     "heading": "Suit info",
     "images": [
-      { "image": "/uploads/suit-closeup-glasses-1.jpg", "alt": "Close-up of a grey fursuit head wearing round glasses" },
-      { "image": "/uploads/suit-closeup-glasses-2.jpg", "alt": "Close-up of a grey fursuit muzzle with round glasses" }
+      {
+        "image": "/uploads/suit-closeup-glasses-1.jpg",
+        "alt": "Close-up of a grey fursuit head wearing round glasses"
+      },
+      {
+        "image": "/uploads/suit-closeup-glasses-2.jpg",
+        "alt": "Close-up of a grey fursuit muzzle with round glasses"
+      }
     ],
     "referenceTitle": "Your character, your suit!",
     "referenceText": "Your fursuit is built around your own lovely fursona, so the clearer your vision, the better the result. Please provide a clear multi-view reference sheet that includes all the details exactly as you want them in the final suit. This reference will be followed strictly during the build process. Changes made after submitting your reference sheet will not be added to the suit. For example, if markings, colors, or design elements are changed later, those updates will not be incorporated. Be sure your reference is complete and final before submitting.",
@@ -31,12 +37,30 @@
   "prices": {
     "heading": "Payment & prices",
     "items": [
-      { "name": "Heads", "price": "€550+" },
-      { "name": "Handpaws", "price": "€115+" },
-      { "name": "Feetpaws", "price": "€250+" },
-      { "name": "Tails", "price": "By size" },
-      { "name": "Mini Partial", "price": "€600+" },
-      { "name": "Full Partial", "price": "€800+" }
+      {
+        "name": "Heads",
+        "price": "€550+"
+      },
+      {
+        "name": "Handpaws",
+        "price": "€115+"
+      },
+      {
+        "name": "Feetpaws",
+        "price": "€250+"
+      },
+      {
+        "name": "Tails",
+        "price": "By size"
+      },
+      {
+        "name": "Mini Partial",
+        "price": "€600+"
+      },
+      {
+        "name": "Full Partial",
+        "price": "€800+"
+      }
     ],
     "note": "All prices are listed in euros (€) and include all fees except shipping.",
     "paymentTitle": "Payment and process",
@@ -49,13 +73,51 @@
   "timeline": {
     "heading": "Creation timeline",
     "steps": [
-      { "title": "In the queue", "text": "Once your slot is secured, you’ll be placed in the queue. The wait time depends on the number of active commissions ahead of you." },
-      { "title": "Production", "text": "When your suit enters production, the magic begins. This stage typically takes around 2–3 months from start to finish." },
-      { "title": "Finishing & shipping", "text": "Final touches, quality checks, and preparation for shipping." }
+      {
+        "title": "In the queue",
+        "text": "Once your slot is secured, you’ll be placed in the queue. The wait time depends on the number of active commissions ahead of you."
+      },
+      {
+        "title": "Production",
+        "text": "When your suit enters production, the magic begins. This stage typically takes around 2–3 months from start to finish."
+      },
+      {
+        "title": "Finishing & shipping",
+        "text": "Final touches, quality checks, and preparation for shipping."
+      }
     ],
     "note": "Please note: timelines are estimates. Delays can happen due to unforeseen circumstances, such as material shipping times, but you’ll always be kept in the loop.",
     "trelloText": "Want to follow the progress? Check the Trello queue:",
     "trelloButton": "Trello queue"
+  },
+  "faq": {
+    "heading": "FAQ",
+    "items": [
+      {
+        "question": "How long does a suit take?",
+        "answer": "Once your slot is secured you're placed in the queue. When your suit enters production, it typically takes around 2–3 months from start to finish."
+      },
+      {
+        "question": "How do I pay?",
+        "answer": "A 50% deposit secures your slot, and the remaining balance is due before shipping. Payments are accepted via PayPal and Tikkie."
+      },
+      {
+        "question": "Is the deposit refundable?",
+        "answer": "No, the deposit is not refundable. Please read the Terms of Service before commissioning."
+      },
+      {
+        "question": "Can I change my reference sheet later?",
+        "answer": "No. Changes made after submitting your reference sheet will not be added to the suit, so make sure it's complete and final."
+      },
+      {
+        "question": "Do I need to be 18 or older?",
+        "answer": "Yes, or you need a guardian to give permission."
+      },
+      {
+        "question": "Can I follow the progress of my suit?",
+        "answer": "Yes, every commission is on the Trello queue, linked in the creation timeline above."
+      }
+    ]
   },
   "form": {
     "heading": "Commission form",

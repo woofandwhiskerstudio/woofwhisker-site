@@ -1,6 +1,8 @@
+import { getSeason } from './season.js';
+
 // Small burst of paws and stars when a button is clicked.
 
-const COLORS = ['#3B6EA8', '#2E8582', '#8FB4DE', '#F2B66D'];
+const COLORS = getSeason()?.sprinkle ?? ['#3B6EA8', '#2E8582', '#8FB4DE', '#F2B66D'];
 const COUNT = 9;
 
 export function initSprinkle() {
