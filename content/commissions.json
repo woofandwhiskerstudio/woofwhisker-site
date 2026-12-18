@@ -10,6 +10,9 @@
   },
   "suit": {
     "heading": "Suit info",
+    "materialsTitle": "Materials",
+    "referenceTitle": "Your character, your suit!",
+    "includedIntro": "Every suit is crafted with care, comfort, and durability in mind. Your build includes:",
     "images": [
       {
         "image": "/uploads/suit-closeup-glasses-1.jpg",
@@ -20,10 +23,8 @@
         "alt": "Close-up of a grey fursuit muzzle with round glasses"
       }
     ],
-    "referenceTitle": "Your character, your suit!",
     "referenceText": "Your fursuit is built around your own lovely fursona, so the clearer your vision, the better the result. Please provide a clear multi-view reference sheet that includes all the details exactly as you want them in the final suit. This reference will be followed strictly during the build process. Changes made after submitting your reference sheet will not be added to the suit. For example, if markings, colors, or design elements are changed later, those updates will not be incorporated. Be sure your reference is complete and final before submitting.",
-    "includedTitle": "What is included in your suit?",
-    "includedIntro": "Every suit is crafted with care, comfort, and durability in mind. Your build includes:",
+    "materialsText": "We use high-quality faux fur from Stoffhummel, in partnership with Big Z Fabric, to ensure a soft, durable, and vibrant finish.",
     "included": [
       "A built-in fan in the muzzle for ventilation (power bank included; requires 3 AA batteries, USB-C)",
       "Fully lined",
@@ -31,19 +32,18 @@
       "A sturdy 3D-printed head base",
       "A discreet pocket in the neck for small essentials"
     ],
-    "materialsTitle": "Materials",
-    "materialsText": "We use high-quality faux fur from Stoffhummel, in partnership with Big Z Fabric, to ensure a soft, durable, and vibrant finish."
+    "includedTitle": "What is included in your suit?"
   },
   "prices": {
     "heading": "Payment & prices",
     "items": [
       {
         "name": "Heads",
-        "price": "€550+"
+        "price": "€650+"
       },
       {
         "name": "Handpaws",
-        "price": "€115+"
+        "price": "€110+"
       },
       {
         "name": "Feetpaws",
@@ -55,11 +55,11 @@
       },
       {
         "name": "Mini Partial",
-        "price": "€600+"
+        "price": "€750+"
       },
       {
         "name": "Full Partial",
-        "price": "€800+"
+        "price": "€950+"
       }
     ],
     "note": "All prices are listed in euros (€) and include all fees except shipping.",
