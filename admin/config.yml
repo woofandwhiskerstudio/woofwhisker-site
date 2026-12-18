@@ -5,7 +5,7 @@
 
 backend:
   name: github
-  repo: OWNER/woofwhisker-site
+  repo: woofandwhiskerstudio/woofwhisker-site
   branch: main
 
 # Lets you test the panel locally with `npx decap-server` (no login needed)
