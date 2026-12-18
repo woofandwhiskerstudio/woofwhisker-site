@@ -47,7 +47,7 @@ the header pill, the status banner, the sidebar label and whether the commission
 - [ ] Create the Netlify site from this repo (publish directory: `.`, no build command)
 - [ ] Set up GitHub OAuth for the control panel on Netlify
 - [ ] Turn on email notifications for the `commission` form in Netlify
-- [ ] Confirm the commission form fields with the owner
+- [x] Commission form fields (from the owner's sheet)
 - [ ] Add the real photos (`uploads/`) and fill in alt texts
 - [x] Share image at `uploads/og-image.jpg`
 - [x] Real Instagram, Telegram, email, ToS and Trello links
