@@ -54,7 +54,8 @@
           <li><a href="#suit"><span class="n">02</span><span data-c="commissions.suit.heading"></span></a></li>
           <li><a href="#prices"><span class="n">03</span><span data-c="commissions.prices.heading"></span></a></li>
           <li><a href="#timeline"><span class="n">04</span><span data-c="commissions.timeline.heading"></span></a></li>
-          <li><a href="#form"><span class="n">05</span><span data-status="form-nav"></span></a></li>
+          <li><a href="#faq"><span class="n">05</span><span data-c="commissions.faq.heading"></span></a></li>
+          <li><a href="#form"><span class="n">06</span><span data-status="form-nav"></span></a></li>
         </ol>
       </aside>
 
@@ -117,49 +118,194 @@
         </section>
 
         <!-- 5. Commission form -->
+        <section class="csec" id="faq">
+          <h2 data-c="commissions.faq.heading"></h2>
+          <div class="faq" data-render="faq"></div>
+        </section>
+
         <section class="csec" id="form">
           <h2 data-status="form-nav"></h2>
           <p class="muted form-intro" data-c="commissions.form.intro"></p>
 
-          <!-- Fields are a first draft, still to be confirmed with the owner -->
-          <form class="cform" name="commission" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+          <form class="cform" name="commission" method="POST" action="thanks.html" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" data-commission-form>
             <input type="hidden" name="form-name" value="commission">
+            <input type="hidden" name="selection_summary" value="">
+            <input type="hidden" name="price_estimate" value="">
             <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
 
-            <div class="field">
-              <label for="f-name">Name</label>
-              <input id="f-name" name="name" required autocomplete="name" placeholder="Your name">
-            </div>
-            <div class="field">
-              <label for="f-contact">Contact</label>
-              <input id="f-contact" name="contact" required placeholder="Telegram, Instagram or email">
-            </div>
-            <div class="field">
-              <label for="f-type">Type of suit</label>
-              <select id="f-type" name="type" required>
-                <option value="">Choose one</option>
-                <option>Head</option>
-                <option>Mini partial</option>
-                <option>Full partial</option>
-                <option>Handpaws / feetpaws / tail</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="f-budget">Budget (€)</label>
-              <input id="f-budget" name="budget" type="number" min="0" inputmode="numeric" placeholder="e.g. 800">
-            </div>
-            <div class="field field--full">
-              <label for="f-ref">Reference sheet link</label>
-              <input id="f-ref" name="reference" type="url" required placeholder="https://…">
-            </div>
-            <div class="field field--full">
-              <label for="f-notes">Anything else?</label>
-              <textarea id="f-notes" name="notes" placeholder="Special wishes, questions…"></textarea>
-            </div>
-            <div class="field field--full field--check">
-              <label><input type="checkbox" name="tos" required> I've read and agree to the Terms of Service</label>
-            </div>
-            <div><button class="btn btn--accent" type="submit" data-c="commissions.form.submitButton"></button></div>
+            <!-- Your character -->
+            <fieldset class="fgroup">
+              <legend>Your character</legend>
+              <div class="fgrid">
+                <div class="field">
+                  <label for="f-name">Character's name</label>
+                  <input id="f-name" name="character_name" required>
+                </div>
+                <div class="field">
+                  <label for="f-species">Species</label>
+                  <input id="f-species" name="species" required>
+                </div>
+                <div class="field field--full">
+                  <label for="f-insight">Fun insight about your character</label>
+                  <textarea id="f-insight" name="character_insight" rows="3"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Contact -->
+            <fieldset class="fgroup">
+              <legend>How to reach you</legend>
+              <div class="fgrid">
+                <div class="field">
+                  <label for="f-email">Email</label>
+                  <input id="f-email" name="email" type="email" required autocomplete="email">
+                </div>
+                <div class="field">
+                  <label for="f-contact">Telegram, Discord or Instagram username</label>
+                  <input id="f-contact" name="contact" required placeholder="@username">
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Checks -->
+            <fieldset class="fgroup">
+              <legend>Before we start</legend>
+
+              <div class="question">
+                <p class="question__label" id="q-age">Are you 18 or older?</p>
+                <p class="question__hint">You're required to be 18 or older, or have a guardian give permission.</p>
+                <div class="choices" role="radiogroup" aria-labelledby="q-age">
+                  <label class="choice"><input type="radio" name="age_18_plus" value="Yes" required><span>Yes</span></label>
+                  <label class="choice"><input type="radio" name="age_18_plus" value="No"><span>No</span></label>
+                </div>
+              </div>
+
+              <div class="question">
+                <p class="question__label" id="q-deposit">Are you ready to pay 50% up front for a slot?</p>
+                <p class="question__hint">The deposit is not refundable, see the Terms of Service.</p>
+                <div class="choices" role="radiogroup" aria-labelledby="q-deposit">
+                  <label class="choice"><input type="radio" name="deposit_ok" value="Yes" required><span>Yes</span></label>
+                  <label class="choice"><input type="radio" name="deposit_ok" value="No"><span>No</span></label>
+                </div>
+              </div>
+
+              <div class="question">
+                <p class="question__label" id="q-tos">Have you read Woof and Whisker Studio's <a href="#" data-href="settings.links.tos" target="_blank" rel="noopener">Terms of Service</a>?</p>
+                <p class="question__hint">If you select no, your request won't be valid.</p>
+                <div class="choices" role="radiogroup" aria-labelledby="q-tos">
+                  <label class="choice"><input type="radio" name="tos_read" value="Yes" required><span>Yes</span></label>
+                  <label class="choice"><input type="radio" name="tos_read" value="No"><span>No</span></label>
+                </div>
+                <p class="question__error" data-tos-error hidden>Please read the Terms of Service first. Requests without it can't be accepted.</p>
+              </div>
+            </fieldset>
+
+            <!-- Parts -->
+            <fieldset class="fgroup">
+              <legend>Desired parts</legend>
+              <p class="question__hint">Pick everything you'd like. Options for each part open when you select it.</p>
+              <p class="question__error" data-parts-error hidden>Pick at least one part.</p>
+
+              <div class="part">
+                <label class="part__head"><input type="checkbox" name="part_head" value="Fursuit head" data-price="650" data-part><span>Fursuit head</span><b>€650+</b></label>
+                <div class="part__body" hidden>
+                  <p class="part__sub">Things you can add</p>
+                  <div class="opts">
+                    <label class="opt"><input type="checkbox" name="head_addons" value="Eye domes" data-price="35"><span>Eye domes</span><small>+€35</small></label>
+                    <label class="opt"><input type="checkbox" name="head_addons" value="Fan inside the muzzle" data-price="20"><span>Fan inside the muzzle</span><small>+€20</small></label>
+                    <label class="opt"><input type="checkbox" name="head_addons" value="Eyelids" data-price="10"><span>Eyelids</span><small>+€10</small></label>
+                    <label class="opt"><input type="checkbox" name="head_addons" value="Tongue" data-price="5"><span>Tongue</span><small>+€5</small></label>
+                  </div>
+                  <p class="part__sub">Hairstyle</p>
+                  <div class="opts">
+                    <label class="opt"><input type="radio" name="head_hairstyle" value="None" data-price="0" checked><span>None</span><small>+€0</small></label>
+                    <label class="opt"><input type="radio" name="head_hairstyle" value="Simple hairstyle (tuft)" data-price="10"><span>Simple (tuft)</span><small>+€10</small></label>
+                    <label class="opt"><input type="radio" name="head_hairstyle" value="Complex hairstyle" data-price="50"><span>Complex</span><small>+€50</small></label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="part">
+                <label class="part__head"><input type="checkbox" name="part_paws" value="Paws" data-price="125" data-part><span>Paws</span><b>€125+</b></label>
+                <div class="part__body" hidden>
+                  <p class="part__sub">Style</p>
+                  <div class="opts">
+                    <label class="opt"><input type="radio" name="paws_style" value="Slim fit" data-price="50" data-required-with-part><span>Slim fit</span><small>+€50</small></label>
+                    <label class="opt"><input type="radio" name="paws_style" value="Kemono" data-price="25"><span>Kemono</span><small>+€25</small></label>
+                  </div>
+                  <p class="part__sub">Extras</p>
+                  <div class="opts">
+                    <label class="opt"><input type="checkbox" name="paws_extras" value="Claws" data-price="-15"><span>Claws</span><small>−€15</small></label>
+                    <label class="opt"><input type="checkbox" name="paws_extras" value="Nails" data-price="20"><span>Nails</span><small>+€20</small></label>
+                    <label class="opt"><input type="checkbox" name="paws_extras" value="Elbow length" data-price="50"><span>Elbow length</span><small>+€50</small></label>
+                    <label class="opt"><input type="checkbox" name="paws_extras" value="Squeakers" data-price="5"><span>Squeakers</span><small>+€5</small></label>
+                    <label class="opt"><input type="checkbox" name="paws_extras" value="Finger escapes" data-price="25"><span>Finger escapes</span><small>+€25</small></label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="part">
+                <label class="part__head"><input type="checkbox" name="part_tail" value="Tail" data-price="30" data-part><span>Tail</span><b>€30+</b></label>
+                <div class="part__body" hidden>
+                  <p class="part__sub">Size</p>
+                  <div class="opts">
+                    <label class="opt"><input type="radio" name="tail_size" value="Nub" data-price="0" data-required-with-part><span>Nub</span><small>+€0</small></label>
+                    <label class="opt"><input type="radio" name="tail_size" value="Small" data-price="45"><span>Small</span><small>+€45</small></label>
+                    <label class="opt"><input type="radio" name="tail_size" value="Medium" data-price="90"><span>Medium</span><small>+€90</small></label>
+                    <label class="opt"><input type="radio" name="tail_size" value="Large" data-price="170"><span>Large</span><small>+€170</small></label>
+                    <label class="opt"><input type="radio" name="tail_size" value="Floor dragger" data-price="220"><span>Floor dragger</span><small>+€220</small></label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="part">
+                <label class="part__head"><input type="checkbox" name="part_feetpaws" value="Digi feet paws" data-price="30" data-part><span>Digi feet paws</span><b>€30+</b></label>
+                <div class="part__body" hidden>
+                  <p class="part__sub">Extras</p>
+                  <div class="opts">
+                    <label class="opt"><input type="checkbox" name="feetpaws_extras" value="Nails" data-price="20"><span>Nails</span><small>+€20</small></label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="question question--complexity">
+                <p class="question__label" id="q-complexity">Complexity</p>
+                <p class="question__hint">This mainly counts for heads, but if you want anything else, please pick one too.</p>
+                <div class="opts" role="radiogroup" aria-labelledby="q-complexity">
+                  <label class="opt"><input type="radio" name="complexity" value="Simple" data-price="0" required><span>Simple</span><small>+€0</small></label>
+                  <label class="opt"><input type="radio" name="complexity" value="Medium" data-price="50"><span>Medium</span><small>+€50</small></label>
+                  <label class="opt"><input type="radio" name="complexity" value="High" data-price="150"><span>High</span><small>+€150</small></label>
+                  <label class="opt"><input type="radio" name="complexity" value="Extreme" data-price="250"><span>Extreme</span><small>+€250</small></label>
+                </div>
+              </div>
+
+              <div class="estimate" aria-live="polite">
+                <div>
+                  <span class="estimate__label">Price estimate</span>
+                  <b class="estimate__total" data-estimate>€0</b>
+                </div>
+                <p class="estimate__note">This is an estimate. Bundles, like paws + head, get a discount.</p>
+              </div>
+            </fieldset>
+
+            <!-- Ref + notes -->
+            <fieldset class="fgroup">
+              <legend>Reference and notes</legend>
+              <div class="fgrid">
+                <div class="field field--full">
+                  <label for="f-ref">Reference sheet</label>
+                  <input id="f-ref" name="reference_sheet" type="file" accept="image/*,.pdf" required>
+                  <p class="question__hint">An image or PDF, max 8 MB.</p>
+                  <p class="question__error" data-file-error hidden>That file is too big. Please keep it under 8 MB, or put a link in the notes.</p>
+                </div>
+                <div class="field field--full">
+                  <label for="f-notes">Extra notes</label>
+                  <textarea id="f-notes" name="extra_notes" rows="4"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="cform__submit"><button class="btn btn--accent" type="submit" data-c="commissions.form.submitButton"></button></div>
           </form>
 
           <div class="closed-msg">

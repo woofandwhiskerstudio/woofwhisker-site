@@ -123,6 +123,9 @@ p + p { margin-top: var(--s3); }
   align-items: flex-end;
 }
 .img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Real photos keep their own proportions (no cropping); only empty placeholders use a fixed shape. */
+.img:has(img) { aspect-ratio: auto !important; display: block; background: none; }
+.img:has(img) img { position: static; height: auto; }
 .img .ph { position: absolute; inset: 0; display: grid; place-items: center; color: rgba(26, 36, 51, .16); }
 .img .ph svg { width: 30%; max-width: 72px; height: auto; }
 .img .cap { position: relative; font-size: .75rem; font-weight: 600; color: var(--muted); padding: .6rem .8rem; }
