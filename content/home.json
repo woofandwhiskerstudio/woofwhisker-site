@@ -2,12 +2,18 @@
   "hero": {
     "eyebrow": "Kemono fursuit studio · Netherlands",
     "title": "Woof and Whisker Studio",
-    "lead": "A small independent maker specializing in custom kemono-style fursuits.",
+    "lead": "A small independent maker specializing in custom kemono-style fursuits. sddfsdf",
     "primaryButton": "View commissions",
     "secondaryButton": "See the gallery",
     "images": [
-      { "image": "/uploads/hero-blue-head.jpg", "alt": "Blue and white kemono fursuit head with big blue eyes" },
-      { "image": "/uploads/hero-blue-suit-glasses.jpg", "alt": "Blue kemono fursuit holding a pair of round glasses" }
+      {
+        "image": "/uploads/hero-blue-head.jpg",
+        "alt": "Blue and white kemono fursuit head with big blue eyes"
+      },
+      {
+        "image": "/uploads/hero-blue-suit-glasses.jpg",
+        "alt": "Blue kemono fursuit holding a pair of round glasses"
+      }
     ]
   },
   "about": {
@@ -19,10 +25,19 @@
       "This means your fursuit will always be checked by three people: the maker, the tester, and the photographer."
     ],
     "facts": [
-      { "value": "Nov 2024", "label": "First fursuit made" },
-      { "value": "3× checked", "label": "Maker, tester and photographer" }
+      {
+        "value": "Nov 2024",
+        "label": "First fursuit made"
+      },
+      {
+        "value": "3× checked",
+        "label": "Maker, tester and photographer"
+      }
     ],
-    "image": { "image": "/uploads/studio-duo.jpg", "alt": "Two fursuits from the studio posing together" }
+    "image": {
+      "image": "/uploads/studio-duo.jpg",
+      "alt": "Two fursuits from the studio posing together"
+    }
   },
   "team": {
     "eyebrow": "The team",
