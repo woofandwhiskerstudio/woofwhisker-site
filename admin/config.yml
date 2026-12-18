@@ -7,6 +7,7 @@ backend:
   name: github
   repo: woofandwhiskerstudio/woofwhisker-site
   branch: main
+  site_domain: https://woofandwhiskerstudio.netlify.app
 
 # Lets you test the panel locally with `npx decap-server` (no login needed)
 local_backend: true
