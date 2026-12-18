@@ -1,0 +1,99 @@
+{
+  "page": {
+    "eyebrow": "Gallery",
+    "title": "Finished suits."
+  },
+  "years": [
+    {
+      "year": "2026",
+      "items": [
+        {
+          "image": "/uploads/2026-blue-partial.jpg",
+          "alt": "Blue and white partial fursuit",
+          "link": "https://www.instagram.com/p/DVgb-C8DL4u/",
+          "categories": [
+            "Partials"
+          ]
+        },
+        {
+          "image": "/uploads/2026-grey-head-glasses.jpg",
+          "alt": "Grey fursuit head with round glasses",
+          "link": "https://www.instagram.com/p/DYAKZWljNLa/",
+          "categories": [
+            "Heads"
+          ]
+        },
+        {
+          "image": "/uploads/2026-red-black-handpaws.jpg",
+          "alt": "Black handpaws with red claws",
+          "link": "",
+          "categories": [
+            "Paws"
+          ]
+        },
+        {
+          "image": "/uploads/2026-light-blue-handpaws.jpg",
+          "alt": "Light blue handpaws with pink pads",
+          "link": "",
+          "categories": [
+            "Paws"
+          ]
+        },
+        {
+          "image": "/uploads/2026-black-white-handpaws.jpg",
+          "alt": "Black and white handpaws with white claws",
+          "link": "",
+          "categories": [
+            "Paws"
+          ]
+        },
+        {
+          "image": "/uploads/2026-purple-head.jpg",
+          "alt": "Purple and white fursuit head",
+          "link": "",
+          "categories": [
+            "Heads"
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "items": [
+        {
+          "image": "/uploads/2025-leopard-partial.jpg",
+          "alt": "Leopard-spotted fursuit with tail",
+          "link": "",
+          "categories": [
+            "Partials"
+          ]
+        },
+        {
+          "image": "/uploads/2025-brown-head-handpaws.jpg",
+          "alt": "Dark brown fursuit head with handpaws",
+          "link": "",
+          "categories": [
+            "Heads",
+            "Paws"
+          ]
+        },
+        {
+          "image": "/uploads/2025-navy-head.jpg",
+          "alt": "Navy blue fursuit head with glasses",
+          "link": "",
+          "categories": [
+            "Heads"
+          ]
+        },
+        {
+          "image": "/uploads/2025-black-white-handpaws.jpg",
+          "alt": "Black and white handpaws with a cross marking",
+          "link": "",
+          "categories": [
+            "Paws"
+          ]
+        }
+      ]
+    }
+  ]
+}

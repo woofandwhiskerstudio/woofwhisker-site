@@ -1,0 +1,70 @@
+{
+  "hero": {
+    "eyebrow": "Kemono fursuit studio · Netherlands",
+    "title": "Woof and Whisker Studio",
+    "lead": "A small independent maker specializing in custom kemono-style fursuits.",
+    "primaryButton": "View commissions",
+    "secondaryButton": "See the gallery",
+    "images": [
+      { "image": "/uploads/hero-blue-head.jpg", "alt": "Blue and white kemono fursuit head with big blue eyes" },
+      { "image": "/uploads/hero-blue-suit-glasses.jpg", "alt": "Blue kemono fursuit holding a pair of round glasses" }
+    ]
+  },
+  "about": {
+    "eyebrow": "Meet the studio",
+    "title": "Handcrafted, checked three times.",
+    "paragraphs": [
+      "Woof and Whisker Studio is a small independent maker specializing in custom kemono-style fursuits. Each suit is carefully handcrafted with a focus on cute expressions, soft shapes, and capturing the unique personality of every character. With attention to detail, comfort, and quality, the studio works to bring characters to life through expressive designs and thoughtful craftsmanship.",
+      "We started this partnership as good friends and we will be helping each other out wherever we can. I started making fursuits in November 2024 and have been creating more ever since. I’m now starting a studio together with my partner (Ace Furfox). He helps ensure that all the details are correct and that each suit is comfortable, offering an outside perspective on my work.",
+      "This means your fursuit will always be checked by three people: the maker, the tester, and the photographer."
+    ],
+    "facts": [
+      { "value": "Nov 2024", "label": "First fursuit made" },
+      { "value": "3× checked", "label": "Maker, tester and photographer" }
+    ],
+    "image": { "image": "/uploads/studio-duo.jpg", "alt": "Two fursuits from the studio posing together" }
+  },
+  "team": {
+    "eyebrow": "The team",
+    "title": "Who touches your suit.",
+    "members": [
+      {
+        "name": "The maker",
+        "role": "Founder & maker",
+        "link": "",
+        "linkLabel": "",
+        "text": "Started making fursuits in November 2024 and has been creating more ever since.",
+        "image": "",
+        "alt": ""
+      },
+      {
+        "name": "Ace Furfox",
+        "role": "Partner & suit tester",
+        "link": "",
+        "linkLabel": "",
+        "text": "Helps ensure that all the details are correct and that each suit is comfortable, offering an outside perspective on the work.",
+        "image": "",
+        "alt": ""
+      },
+      {
+        "name": "George the protogen",
+        "role": "Photographer",
+        "link": "https://www.georgeshoots.nl",
+        "linkLabel": "georgeshoots.nl",
+        "text": "Through our partnership with George, the protographer, we provide high-quality, detailed photos of your fursuit before you receive it. His eye for lighting, angles, and presentation gives you a complete and accurate preview before your fursuit arrives.",
+        "image": "",
+        "alt": ""
+      }
+    ]
+  },
+  "galleryTeaser": {
+    "eyebrow": "Recent work",
+    "title": "From the gallery.",
+    "button": "Full gallery"
+  },
+  "cta": {
+    "eyebrow": "Your character, your suit",
+    "title": "Want a suit of your own?",
+    "text": "Want to commission me or interested in a free quote? Text me on Instagram or Telegram!"
+  }
+}
