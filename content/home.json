@@ -27,7 +27,7 @@
     "facts": [
       {
         "value": "Nov 2024",
-        "label": "First fursuit made"
+        "label": "The first fursuit I ever created"
       },
       {
         "value": "3× checked",
@@ -44,20 +44,20 @@
     "title": "Who touches your suit.",
     "members": [
       {
-        "name": "The maker",
+        "name": "Droplet",
         "role": "Founder & maker",
         "link": "",
         "linkLabel": "",
-        "text": "Started making fursuits in November 2024 and has been creating more ever since.",
+        "text": "I started making fursuits in November 2023. My first attempts weren't the prettiest... but I instantly fell in love with the craft! Ever since, I've wanted to make fursuiting more accessible to everyone. I have so much love and passion for this hobby and the furry fandom, and I want to share that with others!\n\nI'm the main person behind this studio, so you'll mostly be chatting directly with me!",
         "image": "",
         "alt": ""
       },
       {
         "name": "Ace Furfox",
-        "role": "Partner & suit tester",
+        "role": "My fiancé & suit tester",
         "link": "",
         "linkLabel": "",
-        "text": "Helps ensure that all the details are correct and that each suit is comfortable, offering an outside perspective on the work.",
+        "text": "Helps ensure that all the details are correct and that each suit is comfortable, offering an outside perspective of the work.",
         "image": "",
         "alt": ""
       },
