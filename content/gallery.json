@@ -8,11 +8,19 @@
       "year": "2026",
       "items": [
         {
-          "image": "/uploads/2026-blue-partial.jpg",
-          "alt": "Blue and white partial fursuit",
-          "link": "https://www.instagram.com/p/DVgb-C8DL4u/",
+          "image": "/uploads/bitzencollab1.png",
+          "alt": "BITZEN",
+          "link": "https://www.instagram.com/p/Dej2KF-jCGr/?img_index=1",
           "categories": [
             "Partials"
+          ]
+        },
+        {
+          "image": "/uploads/bitzencollab2.png",
+          "alt": "BITZEN",
+          "link": "https://www.instagram.com/p/Dej2KF-jCGr/?img_index=1",
+          "categories": [
+            "Heads"
           ]
         },
         {
@@ -21,6 +29,14 @@
           "link": "https://www.instagram.com/p/DYAKZWljNLa/",
           "categories": [
             "Heads"
+          ]
+        },
+        {
+          "image": "/uploads/2026-blue-partial.jpg",
+          "alt": "Blue and white partial fursuit",
+          "link": "https://www.instagram.com/p/DVgb-C8DL4u/",
+          "categories": [
+            "Partials"
           ]
         },
         {
