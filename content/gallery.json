@@ -8,6 +8,23 @@
       "year": "2026",
       "items": [
         {
+          "image": "/uploads/ffuffixcollab1.png",
+          "alt": "FFUFFIX",
+          "categories": [
+            "Partials",
+            "Heads"
+          ],
+          "link": "https://www.instagram.com/p/Dg57yVaiOAz/?img_index=1"
+        },
+        {
+          "image": "/uploads/ffuffixcollab2.png",
+          "alt": "FFUFFIX",
+          "link": "https://www.instagram.com/p/Dg57yVaiOAz/?img_index=1",
+          "categories": [
+            "Partials"
+          ]
+        },
+        {
           "image": "/uploads/bitzencollab1.png",
           "alt": "BITZEN",
           "link": "https://www.instagram.com/p/Dej2KF-jCGr/?img_index=1",
