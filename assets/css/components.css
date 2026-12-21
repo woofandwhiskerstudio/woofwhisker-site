@@ -153,6 +153,7 @@
 .question__hint { font-size: .85rem; color: var(--muted); margin-top: .15rem; }
 .question__error { font-size: .85rem; font-weight: 600; color: #B4432F; margin-top: var(--s1); }
 .question--complexity { margin-top: var(--s5); }
+.question--colours { margin-top: var(--s4); }
 
 .choices { display: flex; gap: var(--s2); margin-top: var(--s2); }
 .choice, .opt { position: relative; cursor: pointer; }
@@ -242,7 +243,7 @@
 .year + .year { border-top: 1px solid var(--line); }
 .year h2 { display: flex; align-items: baseline; gap: var(--s3); margin-bottom: var(--s5); }
 .year h2 small { font-family: var(--sans); font-size: .9rem; color: var(--muted); }
-.gallery-grid { columns: 3; column-gap: var(--s4); }
+.gallery-grid { columns: 2; column-gap: var(--s4); }
 .gallery-grid .tile { break-inside: avoid; margin-bottom: var(--s4); }
 .gallery-grid .tile { display: block; width: 100%; border: 0; padding: 0; background: none; border-radius: var(--radius); cursor: zoom-in; transition: transform .25s ease; }
 .gallery-grid .tile:hover { transform: scale(1.015); }
@@ -414,6 +415,10 @@
   .lightbox__nav, .lightbox__nav[hidden] { display: none; }
   .lightbox__stage .img { width: 88vw; }
   .lightbox__stage .img img { max-width: 92vw; }
+
+@media (max-width: 520px) {
+  .gallery-grid { columns: 1; }
+}
   .to-top { right: var(--s3); bottom: var(--s3); width: 46px; height: 46px; }
   .cta { padding: var(--s6) var(--s4); }
 }
