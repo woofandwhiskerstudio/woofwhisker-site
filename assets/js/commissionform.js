@@ -23,6 +23,7 @@ export function initCommissionForm() {
   const fileError = form.querySelector('[data-file-error]');
   const fileInput = form.querySelector('input[type="file"]');
   const complexity = [...form.querySelectorAll('input[name="complexity"]')];
+  const colours = [...form.querySelectorAll('input[name="colours"]')];
 
   const bodyOf = (partInput) => partInput.closest('.part').querySelector('.part__body');
 
@@ -68,9 +69,16 @@ export function initCommissionForm() {
       lines.push(`Complexity ${cx.value}: +${euro(Number(cx.dataset.price))}`);
     }
 
-    estimateEl.textContent = euro(total);
+    const col = colours.find((r) => r.checked);
+    const talk = col?.dataset.talk !== undefined;
+    if (col) {
+      total += Number(col.dataset.price);
+      lines.push(talk ? `Colours ${col.value}: price to discuss with maker` : `Colours ${col.value}: +${euro(Number(col.dataset.price))}`);
+    }
+
+    estimateEl.textContent = talk ? `${euro(total)}+` : euro(total);
     form.elements.selection_summary.value = lines.join('\n');
-    form.elements.price_estimate.value = `${euro(total)} (estimate, before bundle discount)`;
+    form.elements.price_estimate.value = `${euro(total)}${talk ? '+' : ''} (estimate, before bundle discount${talk ? ', 6+ colours to discuss with maker' : ''})`;
   };
 
   // Custom checks: at least one part, ToS must be "Yes", file size.
