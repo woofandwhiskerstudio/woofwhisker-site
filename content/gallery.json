@@ -8,6 +8,22 @@
       "year": "2026",
       "items": [
         {
+          "image": "/uploads/bitzen-mini-partial-commision.png",
+          "alt": "NIKOLAY",
+          "link": "https://www.instagram.com/p/DfrNNFujANs/?img_index=1",
+          "categories": [
+            "Partials"
+          ]
+        },
+        {
+          "image": "/uploads/afbeelding_2026-12-22_232229356.png",
+          "categories": [
+            "Paws"
+          ],
+          "alt": "CLOVER PAWS",
+          "link": "https://www.instagram.com/p/DhQ-rLdgOZm/?img_index=1"
+        },
+        {
           "image": "/uploads/ffuffixcollab1.png",
           "alt": "FFUFFIX",
           "categories": [
@@ -36,6 +52,14 @@
           "image": "/uploads/bitzencollab2.png",
           "alt": "BITZEN",
           "link": "https://www.instagram.com/p/Dej2KF-jCGr/?img_index=1",
+          "categories": [
+            "Heads"
+          ]
+        },
+        {
+          "image": "/uploads/2026-purple-head.jpg",
+          "alt": "Purple and white fursuit head",
+          "link": "",
           "categories": [
             "Heads"
           ]
@@ -78,14 +102,6 @@
           "link": "",
           "categories": [
             "Paws"
-          ]
-        },
-        {
-          "image": "/uploads/2026-purple-head.jpg",
-          "alt": "Purple and white fursuit head",
-          "link": "",
-          "categories": [
-            "Heads"
           ]
         }
       ]
